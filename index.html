@@ -1,0 +1,284 @@
+HTML
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Facture officielle - Chantier Mini-Pelle</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #eef2f6;
+      color: #1f2937;
+      margin: 0;
+      padding: 24px 12px;
+    }
+    .carte {
+      max-width: 650px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 32px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      border-top: 6px solid #0f172a;
+      position: relative;
+      overflow: hidden;
+    }
+    .entete {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 16px;
+      border-bottom: 2px solid #f1f5f9;
+      padding-bottom: 20px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 24px;
+      color: #0f172a;
+      letter-spacing: 0.5px;
+    }
+    .sous-titre {
+      margin: 6px 0 0;
+      font-size: 13px;
+      color: #64748b;
+    }
+    .numero-facture {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: bold;
+      color: #334155;
+    }
+    .infos {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin: 24px 0;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    .bloc-info strong {
+      display: block;
+      color: #64748b;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 4px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 24px 0;
+      font-size: 14px;
+    }
+    th {
+      text-align: left;
+      padding: 12px 10px;
+      background: #f8fafc;
+      color: #475569;
+      font-size: 12px;
+      text-transform: uppercase;
+      border-bottom: 2px solid #e2e8f0;
+    }
+    th.droite, td.droite {
+      text-align: right;
+    }
+    td {
+      padding: 14px 10px;
+      border-bottom: 1px solid #f1f5f9;
+    }
+    .barre {
+      color: #94a3b8;
+      text-decoration: line-through;
+    }
+    .remise td {
+      color: #059669;
+      font-weight: bold;
+      background: #ecfdf5;
+    }
+    .zone-total {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #0f172a;
+      color: #ffffff;
+      padding: 18px 22px;
+      border-radius: 8px;
+      margin-top: 10px;
+    }
+    .zone-total .label {
+      font-size: 15px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+    }
+    .zone-total .montant {
+      font-size: 26px;
+      font-weight: bold;
+      color: #34d399;
+    }
+    .actions {
+      text-align: center;
+      margin-top: 28px;
+    }
+    button {
+      padding: 14px 28px;
+      font-size: 16px;
+      font-weight: bold;
+      border: none;
+      border-radius: 8px;
+      background: #059669;
+      color: #ffffff;
+      cursor: pointer;
+      transition: transform 0.15s ease, background 0.15s ease;
+      box-shadow: 0 4px 12px rgba(5, 150, 105, 0.3);
+    }
+    button:hover {
+      background: #047857;
+      transform: translateY(-2px);
+    }
+    button:active {
+      transform: translateY(0);
+    }
+    #reponse {
+      display: none;
+      margin-top: 24px;
+      padding: 20px;
+      background: #f0fdf4;
+      border: 2px dashed #10b981;
+      border-radius: 8px;
+      text-align: center;
+    }
+    .tampon {
+      display: inline-block;
+      color: #059669;
+      border: 3px solid #059669;
+      padding: 4px 14px;
+      font-weight: 900;
+      font-size: 18px;
+      letter-spacing: 2px;
+      transform: rotate(-4deg);
+      margin-bottom: 10px;
+    }
+    #reponse p {
+      margin: 6px 0 0;
+      font-size: 16px;
+      color: #065f46;
+      font-weight: 600;
+    }
+    .pied {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 12px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+  <div class="carte">
+    <div class="entete">
+      <div>
+        <h1>FACTURE DE CHANTIER</h1>
+        <p class="sous-titre">Bilan officiel des travaux à la mini-pelle</p>
+      </div>
+      <div class="numero-facture">N° AMITIÉ-2026-01</div>
+    </div>
+
+    <div class="infos">
+      <div class="bloc-info">
+        <strong>Équipe de chantier</strong>
+        Jean-Louis (Patron & Conducteur d'engins)<br />
+        Laurent dit « Lolo » (Conducteur de machines)<br />
+        Romain (Équipe de choc)
+      </div>
+      <div class="bloc-info" style="text-align: right;">
+        <strong>Destinataires</strong>
+        La frangine à Sonia<br />
+        Le sauveur de Lolo<br />
+        <em>(Qui arrêtent pas d'appeler pour payer !)</em>
+      </div>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Prestation</th>
+          <th class="droite">Montant HT</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <strong>Location & manœuvres à la mini-pelle et machines</strong><br />
+            <small style="color:#64748b;">Conduite de précision assurée par Jean-Louis et Lolo</small>
+          </td>
+          <td class="droite barre">1 450,00 €</td>
+        </tr>
+        <tr>
+          <td>
+            <strong>Main-d'œuvre qualifiée</strong><br />
+            <small style="color:#64748b;">Intervention de choc par Jean-Louis, Lolo & Romain</small>
+          </td>
+          <td class="droite barre">980,00 €</td>
+        </tr>
+        <tr>
+          <td>
+            <strong>Sueur, poussière et bonne humeur</strong><br />
+            <small style="color:#64748b;">Forfait chantier complet sans supplément</small>
+          </td>
+          <td class="droite barre">620,00 €</td>
+        </tr>
+        <tr class="remise">
+          <td>Remise exceptionnelle « Parce que c'est vous » (100 %)</td>
+          <td class="droite">- 3 050,00 €</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="zone-total">
+      <span class="label">Net à payer en euros</span>
+      <span class="montant">0,00 €</span>
+    </div>
+
+    <div class="actions">
+      <button id="btnPayer" onclick="validerApero()">Régler la facture maintenant</button>
+    </div>
+
+    <div id="reponse">
+      <div class="tampon">NON PAYABLE EN €</div>
+      <p>🍻 Règlement exigé uniquement en <strong>APÉRO</strong> !</p>
+      <p style="font-size: 14px; font-weight: normal; color: #047857;">
+        Préparez les verres et les cacahuètes, Jean-Louis, Lolo et Romain arrivent.
+      </p>
+    </div>
+
+    <div class="pied">
+      Document généré avec amitié • TVA non applicable, article « C'est cadeau »
+    </div>
+  </div>
+
+  <!-- Petite bibliothèque gratuite pour les confettis -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <script>
+    function validerApero() {
+      document.getElementById("reponse").style.display = "block";
+      document.getElementById("btnPayer").style.display = "none";
+
+      if (typeof confetti === "function") {
+        confetti({
+          particleCount: 120,
+          spread: 80,
+          origin: { y: 0.6 }
+        });
+      }
+    }
+  </script>
+</body>
+</html>
