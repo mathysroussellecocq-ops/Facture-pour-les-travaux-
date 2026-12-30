@@ -95,10 +95,6 @@ HTML
       padding: 14px 10px;
       border-bottom: 1px solid #f1f5f9;
     }
-    .barre {
-      color: #94a3b8;
-      text-decoration: line-through;
-    }
     .remise td {
       color: #059669;
       font-weight: bold;
@@ -120,7 +116,7 @@ HTML
       letter-spacing: 0.8px;
     }
     .zone-total .montant {
-      font-size: 26px;
+      font-size: 24px;
       font-weight: bold;
       color: #34d399;
     }
@@ -200,7 +196,7 @@ HTML
       </div>
       <div class="bloc-info" style="text-align: right;">
         <strong>Destinataires</strong>
-        La frangine à Sonia<br />
+        La frangine de Sonia<br />
         Le sauveur de Lolo<br />
         <em>(Qui arrêtent pas d'appeler pour payer !)</em>
       </div>
@@ -210,50 +206,50 @@ HTML
       <thead>
         <tr>
           <th>Prestation</th>
-          <th class="droite">Montant HT</th>
+          <th class="droite">Tarif en apéros</th>
         </tr>
       </thead>
       <tbody>
         <tr>
           <td>
-            <strong>Location & manœuvres à la mini-pelle et machines</strong><br />
+            <strong>Sortie & manœuvres à la mini-pelle </strong><br />
             <small style="color:#64748b;">Conduite de précision assurée par Jean-Louis et Lolo</small>
           </td>
-          <td class="droite barre">1 450,00 €</td>
+          <td class="droite"><strong>2 apéros</strong></td>
         </tr>
         <tr>
           <td>
             <strong>Main-d'œuvre qualifiée</strong><br />
             <small style="color:#64748b;">Intervention de choc par Jean-Louis, Lolo & Romain</small>
           </td>
-          <td class="droite barre">980,00 €</td>
+          <td class="droite"><strong>1 apéro</strong></td>
         </tr>
         <tr>
           <td>
             <strong>Sueur, poussière et bonne humeur</strong><br />
             <small style="color:#64748b;">Forfait chantier complet sans supplément</small>
           </td>
-          <td class="droite barre">620,00 €</td>
+          <td class="droite"><strong>Offert !</strong></td>
         </tr>
         <tr class="remise">
-          <td>Remise exceptionnelle « Parce que c'est vous » (100 %)</td>
-          <td class="droite">- 3 050,00 €</td>
+          <td>Net à payer en euros (remise amitié 100 %)</td>
+          <td class="droite">0,00 €</td>
         </tr>
       </tbody>
     </table>
 
     <div class="zone-total">
-      <span class="label">Net à payer en euros</span>
-      <span class="montant">0,00 €</span>
+      <span class="label">Total à régler</span>
+      <span class="montant">3 apéros 🍻</span>
     </div>
 
     <div class="actions">
-      <button id="btnPayer" onclick="validerApero()">Régler la facture maintenant</button>
+      <button id="btnPayer" onclick="validerApero()">Valider le règlement en apéros</button>
     </div>
 
     <div id="reponse">
-      <div class="tampon">NON PAYABLE EN €</div>
-      <p>🍻 Règlement exigé uniquement en <strong>APÉRO</strong> !</p>
+      <div class="tampon">VALIDÉ EN APÉROS</div>
+      <p>🍻 Règlement fixé à <strong>3 apéros</strong> (0,00 €) !</p>
       <p style="font-size: 14px; font-weight: normal; color: #047857;">
         Préparez les verres et les cacahuètes, Jean-Louis, Lolo et Romain arrivent.
       </p>
